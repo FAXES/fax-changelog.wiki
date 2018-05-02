@@ -4,7 +4,7 @@ The website is the main element for the UI to display.
 
 Inside the `website template` folder is a sample website that you can use edit etc.
 
-1. Install the website files onto a public accessable URL (Eg: http://google.com.au/ - Public meaning anyone can access it)
+1. Install the website files onto a public accessible URL (Eg: http://google.com.au/ - Public meaning anyone can access it)
 
 2. After installing onto your Server make sure the page loads by going to it (Eg: http://example.com/)
 
@@ -17,4 +17,4 @@ Inside the `website template` folder is a sample website that you can use edit e
 
 2. Now in your resource that you installed open `ui/index.html`
 
-3. Edit line 16 in the `src` section change the link to the public accessable one we configured earlier. So edit the link like: `src="http://example.com/"`
+3. Edit line 16 in the `src` section change the link to the public accessible one we configured earlier. So edit the link like: `src="http://example.com/"`
